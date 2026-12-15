@@ -1,0 +1,6 @@
+{
+  "name": "Moto Wewa Douala — Simulateur 3D",
+  "description": "Simulateur réaliste de conduite de moto-taxi (Moto Wewa) dans les rues de Douala au Cameroun avec vue cockpit guidon, physique réaliste et transport de passagers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
